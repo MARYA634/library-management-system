@@ -42,11 +42,12 @@ and overriding), composition (`Loan` has `Date`s, `Library` has collections), op
 overloading (`Date`, `Item::operator==`), pointers (`Item*` polymorphic storage), exception
 handling (custom exception hierarchy with try/catch), modular design (one .h/.cpp per class).
 
-## Team contributions
-| Member | Classes / files |
-|---|---|
-| [Member 1] | Person, Member, Librarian |
-| [Member 2] | Item, Book, Magazine, DVD |
-| [Member 3] | Date, Loan |
-| [Member 4] | Library (incl. file save/load) |
-| [Member 5] | main.cpp, Exceptions.h, README, testing |
+## Team Members and Contributions
+
+| Member | Classes / Files | Responsibilities |
+|---|---|---|
+| Houd Al-Sibani | Person, Member, Librarian | Inheritance and user management |
+| Marya Al-Busaidi | Item, Book, Magazine, DVD | Polymorphism, item management and fine calculation |
+| Al Yazan Al-Hadhrami | Library, Loan | Borrowing, returning, file handling and exception handling |
+
+**Shared Responsibilities:** All team members contributed to project planning, testing, debugging, documentation and final integration.
