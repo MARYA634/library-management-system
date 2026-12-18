@@ -1,13 +1,16 @@
+
 CXX = g++
-CXXFLAGS = -std=c++17 -Wall -Wextra -Isrc
-SRC = $(wildcard src/*.cpp)
+CXXFLAGS = -std=c++17 -Wall -Wextra
+
+SRC = $(wildcard *.cpp)
 OBJ = $(SRC:.cpp=.o)
 
 library: $(OBJ)
 	$(CXX) $(CXXFLAGS) -o $@ $(OBJ)
 
-src/%.o: src/%.cpp
+%.o: %.cpp
 	$(CXX) $(CXXFLAGS) -c $< -o $@
 
 clean:
-	rm -f src/*.o library
+	rm -f *.o library
+
