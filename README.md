@@ -4,12 +4,20 @@ A console-based library system written in C++17. Librarians manage the catalogue
 members search, borrow and return items; overdue items produce fines.
 
 ## Build and run
+
 ```bash
-make            # builds the executable "library"
-./library       # run (first run loads demo data; data is saved to library_data.txt on exit)
+make
+./library
 make clean
 ```
-Or without make: `g++ -std=c++17 -Isrc src/*.cpp -o library`
+
+Or compile manually:
+
+```bash
+g++ -std=c++17 -Wall -Wextra *.cpp -o library
+./library
+```
+
 
 ## Quick demo
 - Choose **2 (Member)**, enter member ID `1`, borrow items, then return with "Days kept" = 20 to see a fine.
